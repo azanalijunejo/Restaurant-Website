@@ -82,30 +82,12 @@ Open **index.html** in your browser.
 
 ## 🌐 Live Demo
 
-https://your-netlify-link.netlify.app
+https://restaurant-website-b.netlify.app
 
 ---
 
-## 📷 Screenshots
 
-Create a folder named **screenshots** and add website images.
 
-```
-screenshots/
-    home.png
-    menu.png
-    gallery.png
-```
-
-Example:
-
-```md
-![Home](screenshots/home.png)
-
-![Menu](screenshots/menu.png)
-
-![Gallery](screenshots/gallery.png)
-```
 
 ---
 
@@ -122,7 +104,7 @@ The website uses a luxury dark theme with gold accents, smooth animations, respo
 Frontend Developer
 
 GitHub:
-https://github.com/yourusername
+https://github.com/azanalijunejo
 
 Portfolio:
 https://yourportfolio.com
